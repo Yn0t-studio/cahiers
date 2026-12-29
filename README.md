@@ -1,2 +1,2 @@
 # cahiers-de-maths
-Mathematics cahiers: short, self-contained Jupyter notebooks
+Cahiers: short, self-contained Jupyter notebooks etudes
